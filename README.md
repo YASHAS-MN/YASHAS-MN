@@ -6,7 +6,7 @@
 
 <img src="https://raw.githubusercontent.com/YASHAS-MN/YASHAS-MN/main/hello-yashas.svg?v=7" width="820" alt="Hello there, I'm Yashas MN">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=850&lines=Kernel+Developer;Yo%2C+let's+build+something+cool!" alt="typing">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=850&lines=Kernel+Developer;Full+Stack+Developer;Linux Systems;Yo%2C+let's+build+something+cool!" alt="typing">
 
 <br>
 
